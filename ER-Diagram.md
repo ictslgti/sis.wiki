@@ -1,0 +1,1 @@
+![ER](https://docs.google.com/drawings/d/e/2PACX-1vTtxV_tF-U64OYQ10JSclVSepTd9PURlmAqj6RLondPaBPA8mTMs021xb7lWykOQpk8MWNBXf99_d-9/pub?w=1752&amp;h=1045)
