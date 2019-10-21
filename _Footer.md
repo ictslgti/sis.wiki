@@ -1,1 +1,1 @@
-(c) 2019
+(c) 2019 Department of information and Communication Technology, Sri Lanka-German Training Institute 
